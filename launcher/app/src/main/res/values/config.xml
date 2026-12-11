@@ -22,12 +22,14 @@
     <bool name="prefer_vendor_settings">true</bool>
 
     <!-- Apps pinned to the dock row at the bottom, in this order. Missing apps are skipped.
-         TVBox is repackaged as com.huawei.himovceie and 芒果TV as com.hunantv.license on this TV
-         (query-activities shows their real launcher classes). -->
+         TVBox is repackaged as com.huawei.himovceie on this TV (Xiaomi CN pi_config blocks original
+         TVBox package names); 芒果TV uses com.starcor.mango (com.hunantv.license on repack builds).
+         query-activities shows their real launcher classes. -->
     <string-array name="dock_apps">
         <item>com.huawei.himovceie</item>
         <item>com.xiaodianshi.tv.yst</item>
         <item>com.netease.cloudmusic.tv</item>
+        <item>com.starcor.mango</item>
         <item>com.hunantv.license</item>
     </string-array>
     <!-- With fewer dock_apps than columns (or a dock app that is not installed), the free dock slots take
